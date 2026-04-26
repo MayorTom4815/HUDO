@@ -1,0 +1,46 @@
+// ! Configuraciones por defecto
+{
+  "default_monitor": 0, // Monitor en donde se mostrará la ventana (en caso de que se tenga dos o mas monitores)
+  "default_gamepad": 0, // El control que se observará al momento de conectar uno. (Solo verá ese control)
+  "window_size": [375, 175], // Tamaño de la ventana
+
+  "gamepad_position": { "x": 90.0, "y": 90.0 }, //Posición del joytick en ventana
+  "gamepad_radius": 55, // Radio del Joystick
+  "buttons_radius": 25, // Radio de los botones
+
+  // Posición de los botones
+  "buttons_position": {
+    "LP": { "x": 210.0, "y": 50.0 },
+    "MP": { "x": 265.0, "y": 50.0 },
+    "HP": { "x": 320.0, "y": 50.0 },
+    "LK": { "x": 210.0, "y": 130.0 },
+    "MK": { "x": 265.0, "y": 130.0 },
+    "HK": { "x": 320.0, "y": 130.0 }
+  },
+
+  /*
+      [Teclado]
+      Para configurar los botones del teclado, solo agrega Vc<LaTeclaDeTuTeclado>.
+      Ej:
+        VcLeftControl
+        VcF1
+        VcRightMeta (Tecla Windows Dercha)
+  */
+
+  "keys": {
+    "directions": {
+      "down": "VcS",
+      "left": "VcA",
+      "right": "VcD",
+      "up": "VcW"
+    },
+    "buttons": {
+      "LP": { "key": "VcI", "btn": "RightFaceLeft" },
+      "MP": { "key": "VcO", "btn": "LeftTrigger1" },
+      "HP": { "key": "VcP", "btn": "RightFaceUp" },
+      "LK": { "key": "VcJ", "btn": "RightFaceDown" },
+      "MK": { "key": "VcK", "btn": "RightTrigger1" },
+      "HK": { "key": "VcL", "btn": "RightFaceRight" }
+    }
+  }
+}
