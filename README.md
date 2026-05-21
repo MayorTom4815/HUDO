@@ -4,7 +4,7 @@
 
 Visualizador gráfico de entradas tipo arcade para joystick o teclado, diseñado como overlay para emuladores. Perfecto para tutoriales de juegos de pelea, demostraciones de habilidad o como herramienta de entrenamiento.
 
-##📌 Características
+## 📌 Características
 
 - El archivo de configuración en "~/HUDO.json".
 - Soporta joystick y teclado.
